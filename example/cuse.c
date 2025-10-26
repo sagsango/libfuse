@@ -8,6 +8,11 @@
 
 */
 
+/*
+ * XXX:
+ *  CUSE - charecter device in user space.
+ */
+
 /** @file
  *
  * This example demonstrates how to implement a character device in
